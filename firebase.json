@@ -14,6 +14,11 @@
         "type": 301
       },
       {
+        "source": "/friday**",
+        "destination": "https://www.sqyre.app/games/cyberpunk-39224b7d/?invite=7HtiZagkTEDv5jXj&img=https%3A%2F%2Fassets.sqyre.app%2Fpublic%2Fgames%2Fcyberpunk-39224b7d%2F1790429266636_ee25771d-crop.png&title=cyberpunk%20%7C%20isfriday",
+        "type": 301
+      },
+      {
         "source": "/ip**",
         "destination": "https://duder5000.com/downloads/cpr-ip.png",
         "type": 301
