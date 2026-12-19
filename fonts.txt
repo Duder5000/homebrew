@@ -1,21 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400;1,700&display=swap');
 
-html body *:not(i):not([class*="icon"]):not([class*="fa-"]):not([class*="material"]):not([class*="pictos"]):not([class*="ui-icon"]):not([class*="Tab"]):not(#sidebar *):not(.ui-tabs *):not([class*="action"]):not([class*="aon"]):not([font*="Pathfinder"]) {
-    font-family: 'Atkinson Hyperlegible', sans-serif !important;
-}
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-@import url('https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400;1,700&display=swap');
-
-html body *:not(i):not([class*="icon"]):not([class*="fa-"]):not([class*="material"]):not([class*="pictos"]):not([class*="ui-icon"]):not([class*="Tab"]):not(#sidebar *):not(.ui-tabs *):not([class*="action"]):not([class*="aon"]):not([font*="Pathfinder"]):not([class*="google-symbols"]):not([class*="gm-"]):not(button *):not([role="button"] *) {
-    font-family: 'Atkinson Hyperlegible', sans-serif !important;
-}
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-@import url('https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400;1,700&display=swap');
-
 html body *:not(i):not([class*="icon"]):not([class*="fa-"]):not([class*="material"]):not([class*="pictos"]):not([class*="ui-icon"]):not([class*="Tab"]):not(#sidebar *):not(.ui-tabs *):not([class*="action"]):not([class*="aon"]):not([font*="Pathfinder"]):not([class*="google-symbols"]):not([class*="gm-"]):not(button *):not([role="button"] *) {
     font-family: 'Atkinson Hyperlegible', sans-serif !important;
 }

@@ -33,6 +33,16 @@
         "destination": "https://www.labnol.org/code/firebase-json-file-generator-201123",
         "type": 302
       }
+    ],
+    "rewrites": [
+      {
+        "source": "/cyberpunk/lifestyles",
+        "destination": "/cyberpunk/lifestyles.png"
+      },
+      {
+        "source": "/cyberpunk/quickhacks",
+        "destination": "/cyberpunk/quickhacks.jpg"
+      }
     ]
   }
 }
